@@ -4,7 +4,7 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 
 public class DBConnection {
-	private static final String URL = "jdbc:mysql://localhost:3306/libro";
+	private static final String URL = "jdbc:mysql:agrega la base de datos aqui  con el localhost";
     private static final String USER = "root";
     private static final String PASS = "";
 
@@ -21,3 +21,4 @@ public class DBConnection {
         return con;
     }
 }
+
